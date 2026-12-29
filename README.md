@@ -81,17 +81,30 @@ luiza = {
 
 <p align="center"><a href="https://github.com/EchoLimbo20?tab=repositories">👉 Ver todos os repositórios</a></p>
 
-## 📚 Estudos para concursos
+## 📚 Estudos para concursos (TEC Concursos)
 
-<!-- Números da pasta LUIPA do TEC Concursos, atualizados à mão. Para mudar, troque o número no meio de cada badge. -->
+<!-- Números das estatísticas do TEC Concursos, atualizados à mão. Para mudar, troque o número no meio de cada badge. -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Quest%C3%B5es%20resolvidas%20(LUIPA)-126-a855f7?style=for-the-badge&logo=bookstack&logoColor=white" alt="Questões resolvidas"/>
-  <img src="https://img.shields.io/badge/TI-62-f472b6?style=for-the-badge" alt="TI"/>
-  <img src="https://img.shields.io/badge/Portugu%C3%AAs-62-22d3ee?style=for-the-badge" alt="Português"/>
-  <img src="https://img.shields.io/badge/Racioc%C3%ADnio%20L%C3%B3gico-2-6d28d9?style=for-the-badge" alt="Raciocínio Lógico"/>
+  <img src="https://img.shields.io/badge/Quest%C3%B5es%20resolvidas-1093-a855f7?style=for-the-badge&logo=bookstack&logoColor=white" alt="Questões resolvidas"/>
+  <img src="https://img.shields.io/badge/Acertos-692-22c55e?style=for-the-badge" alt="Acertos"/>
+  <img src="https://img.shields.io/badge/Erros-401-ef4444?style=for-the-badge" alt="Erros"/>
+  <img src="https://img.shields.io/badge/Aproveitamento-63%2C31%25-f472b6?style=for-the-badge" alt="Aproveitamento"/>
+  <img src="https://img.shields.io/badge/Mat%C3%A9rias-19-22d3ee?style=for-the-badge" alt="Matérias"/>
 </p>
 
-<!-- LeetCode: troque USUARIO_LEETCODE pelo seu usuário e apague as setas de comentário:
+## 🧩 LeetCode
+
+<!-- Números do LeetCode, atualizados à mão. Para mudar, troque o número no meio de cada badge. -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Problemas%20resolvidos-23-ffa116?style=for-the-badge&logo=leetcode&logoColor=white" alt="Problemas resolvidos"/>
+  <img src="https://img.shields.io/badge/Easy-21-00b8a3?style=for-the-badge" alt="Easy"/>
+  <img src="https://img.shields.io/badge/Medium-2-ffc01e?style=for-the-badge" alt="Medium"/>
+  <img src="https://img.shields.io/badge/Hard-0-ef4743?style=for-the-badge" alt="Hard"/>
+  <img src="https://img.shields.io/badge/Submiss%C3%B5es-61-a855f7?style=for-the-badge" alt="Submissões"/>
+  <img src="https://img.shields.io/badge/Aceita%C3%A7%C3%A3o-83%2C6%25-22c55e?style=for-the-badge" alt="Aceitação"/>
+</p>
+
+<!-- Card automático do LeetCode: troque USUARIO_LEETCODE pelo seu usuário e apague as setas de comentário:
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/USUARIO_LEETCODE?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode"/>
 </p>
