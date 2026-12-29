@@ -81,6 +81,22 @@ luiza = {
 
 <p align="center"><a href="https://github.com/EchoLimbo20?tab=repositories">👉 Ver todos os repositórios</a></p>
 
+## 📚 Estudos para concursos
+
+<!-- Números da pasta LUIPA do TEC Concursos, atualizados à mão. Para mudar, troque o número no meio de cada badge. -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Quest%C3%B5es%20resolvidas%20(LUIPA)-126-a855f7?style=for-the-badge&logo=bookstack&logoColor=white" alt="Questões resolvidas"/>
+  <img src="https://img.shields.io/badge/TI-62-f472b6?style=for-the-badge" alt="TI"/>
+  <img src="https://img.shields.io/badge/Portugu%C3%AAs-62-22d3ee?style=for-the-badge" alt="Português"/>
+  <img src="https://img.shields.io/badge/Racioc%C3%ADnio%20L%C3%B3gico-2-6d28d9?style=for-the-badge" alt="Raciocínio Lógico"/>
+</p>
+
+<!-- LeetCode: troque USUARIO_LEETCODE pelo seu usuário e apague as setas de comentário:
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/USUARIO_LEETCODE?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode"/>
+</p>
+-->
+
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -113,12 +129,6 @@ luiza = {
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EchoLimbo20/EchoLimbo20/output/github-snake.svg"/>
     <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/EchoLimbo20/EchoLimbo20/output/github-snake-dark.svg"/>
   </picture>
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=EchoLimbo20&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Troféus"/>
 </p>
 
 <p align="center">
