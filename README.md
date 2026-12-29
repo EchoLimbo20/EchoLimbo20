@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d28d9,100:a855f7&height=200&section=header&text=Luiza&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dados%20%E2%80%A2%20Desenvolvimento%20de%20Software%20%E2%80%A2%20Sistemas%20de%20Informa%C3%A7%C3%A3o&descAlignY=58&descSize=16" width="100%" alt="Banner"/>
+  <img src="./upload-d161d83f015325c4.png" width="100%" alt="Banner da Luiza"/>
 </p>
 
 <p align="center">
