@@ -84,27 +84,41 @@ luiza = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EchoLimbo20&theme=tokyonight" width="100%" alt="Perfil"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EchoLimbo20&theme=radical" width="100%" alt="Perfil"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EchoLimbo20&theme=tokyonight" width="49%" alt="Linguagens por repositório"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EchoLimbo20&theme=tokyonight&utcOffset=-3" width="49%" alt="Horário dos commits"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EchoLimbo20&theme=radical" width="49%" alt="Linguagens por repositório"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EchoLimbo20&theme=radical&utcOffset=-3" width="49%" alt="Horário dos commits"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EchoLimbo20&theme=tokyonight" width="49%" alt="Estatísticas"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EchoLimbo20&theme=tokyonight" width="49%" alt="Linguagens por commit"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EchoLimbo20&theme=radical" width="49%" alt="Estatísticas"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EchoLimbo20&theme=radical" width="49%" alt="Linguagens por commit"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EchoLimbo20&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EchoLimbo20&bg_color=1a1b27&color=f472b6&line=a855f7&point=22d3ee&area=true&area_color=a855f7&hide_border=true&custom_title=Minhas%20contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de atividade"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EchoLimbo20&theme=radical&hide_border=true&locale=pt_BR&ring=A855F7&fire=F472B6&currStreakLabel=22D3EE" alt="Sequência de contribuições"/>
+</p>
+
+## 🐍 Cobrinha das contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EchoLimbo20/EchoLimbo20/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EchoLimbo20/EchoLimbo20/output/github-snake.svg"/>
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/EchoLimbo20/EchoLimbo20/output/github-snake-dark.svg"/>
+  </picture>
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=EchoLimbo20&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Troféus"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=EchoLimbo20&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Troféus"/>
 </p>
 
 <p align="center">
