@@ -7,38 +7,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+a+Luiza+%F0%9F%91%8B;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+na+UDESC;Transformando+dados+em+decis%C3%B5es+%F0%9F%93%8A;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+React" alt="Typing SVG"/>
 </p>
 
-## 🎯 Sobre mim
+## Sobre
 
-```python
-luiza = {
-    "papel": "Estudante de Sistemas de Informação @ UDESC (2024–2028)",
-    "local": "Joinville, SC 🇧🇷  |  raízes em Manaus 🌳",
-
-    "construindo": [
-        "Dashboards e análises de dados",
-        "Aplicações web com dados no front",
-        "Automações em Python",
-    ],
-
-    "aprendendo": [
-        "Análise de dados",
-        "Engenharia de software",
-        "Algoritmos",
-    ],
-
-    "stack": {
-        "dados":    ["Python", "SQL", "Power BI / DAX", "Plotly", "Streamlit"],
-        "frontend": ["React", "JavaScript", "HTML", "CSS"],
-        "backend":  ["REST APIs", "Supabase"],
-        "design":   ["Figma"],
-    },
-
-    "certificacao": "IBM Data Analytics",
-}
-```
-
-> *"Sem dados, você é só mais uma pessoa com uma opinião."*
-> — W. Edwards Deming
+Estudante de **Sistemas de Informação na UDESC** (2024–2028), com foco em **análise de dados** e **desenvolvimento de software**. Certificada em **IBM Data Analytics**, trabalho com Python, SQL e Power BI para transformar dados em dashboards e análises que ajudam a tomar decisões, e com React e JavaScript para construir aplicações web. Estou em busca de oportunidades de estágio e de projetos na área de dados e desenvolvimento.
 
 ## 📫 Conecte-se comigo
 
@@ -109,30 +80,6 @@ luiza = {
   <img src="https://leetcard.jacoblin.cool/USUARIO_LEETCODE?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode"/>
 </p>
 -->
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EchoLimbo20&theme=radical" width="100%" alt="Perfil"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EchoLimbo20&theme=radical" width="49%" alt="Linguagens por repositório"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EchoLimbo20&theme=radical&utcOffset=-3" width="49%" alt="Horário dos commits"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EchoLimbo20&theme=radical" width="49%" alt="Estatísticas"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EchoLimbo20&theme=radical" width="49%" alt="Linguagens por commit"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EchoLimbo20&bg_color=1a1b27&color=f472b6&line=a855f7&point=22d3ee&area=true&area_color=a855f7&hide_border=true&custom_title=Minhas%20contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de atividade"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EchoLimbo20&theme=radical&hide_border=true&locale=pt_BR&ring=A855F7&fire=F472B6&currStreakLabel=22D3EE" alt="Sequência de contribuições"/>
-</p>
 
 ## 🐍 Cobrinha das contribuições
 
